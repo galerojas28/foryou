@@ -1,0 +1,16 @@
+*{box-sizing:border-box} :root{color-scheme:dark}
+html,body{margin:0;min-height:100%}
+body{min-height:100vh;display:grid;place-items:center;overflow-x:hidden;background:radial-gradient(ellipse at 50% 42%,#17283b 0%,#090d17 48%,#04060b 82%);color:#eaf8ff;font-family:ui-monospace,Menlo,Consolas,monospace}
+.scene{position:relative;width:min(100%,900px);min-height:100vh;padding:26px 10px;display:flex;flex-direction:column;align-items:center;justify-content:center;isolation:isolate}
+.eyebrow{color:#8cecff;letter-spacing:.16em;text-transform:uppercase;font-size:clamp(10px,2vw,13px);text-shadow:0 0 12px #4bcfff;text-align:center}
+.bouquet{margin:0;max-width:100%;overflow:visible;white-space:pre;text-align:center;font-size:clamp(6px,1.2vw,11px);line-height:1.12;font-weight:700;color:#b9eaff;text-shadow:0 0 8px currentColor;animation:float 4s ease-in-out infinite}
+.tulip{color:#ff8fc9;text-shadow:0 0 9px #ff5cae}.lily{color:#fff0bd;text-shadow:0 0 9px #ffe28b}.leaf{color:#a8efb0}
+.character{color:#d7efff;text-align:center;margin-top:12px;font-size:10px;line-height:1.05;text-shadow:0 0 8px #8cecff}.character pre{margin:0}
+.caption{color:#8cecff;margin:13px 0 17px;font-size:clamp(12px,2.5vw,17px);text-shadow:0 0 10px #4bcfff;text-align:center}.caption span{color:#ff9bd5}
+button{border:1px solid #8cecff99;border-radius:999px;color:#dffaff;background:#122131cc;padding:11px 20px;font:inherit;font-size:12px;cursor:pointer;transition:.2s}
+button:hover{background:#163247;box-shadow:0 0 22px #5ad2ff55;transform:translateY(-2px)}
+.message{max-width:510px;padding:0 12px;color:#ffd9ed;text-align:center;line-height:1.7;font-size:13px;animation:appear .7s ease both}
+.signature{margin-top:25px;color:#71869a;font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+.stars{position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:radial-gradient(2px 2px at 12% 21%,#fff 50%,transparent 60%),radial-gradient(1px 1px at 83% 17%,#ffe78a 50%,transparent 60%),radial-gradient(2px 2px at 72% 68%,#8cecff 50%,transparent 60%),radial-gradient(1px 1px at 23% 78%,#ff9bd5 50%,transparent 60%),radial-gradient(1px 1px at 91% 49%,#fff 50%,transparent 60%);animation:twinkle 5s infinite alternate}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}@keyframes twinkle{from{opacity:.4}to{opacity:1}}@keyframes appear{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:480px){.scene{padding:20px 5px}.bouquet{font-size:5px}}
